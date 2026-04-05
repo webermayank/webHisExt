@@ -4,7 +4,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const visitCount = document.getElementById("visit-count");
 
   // Function to safely escape HTML
-  function escapeHtml(unsafe) {
+  function escapeHtml(unsafe) {  
     return unsafe
       .replace(/&/g, "&amp;")
       .replace(/</g, "&lt;")
