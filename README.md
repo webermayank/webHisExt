@@ -15,7 +15,7 @@ Enabling quick catch up to closed tabs by mistake , here is veido link of its wo
 8. [License](#license)
 
 ## 📖 Project Overview 
-Chrome Extension: Enhanced URL History & Search Query Extraction is a lightweight Chrome extension that tracks user browsing history, extracts search queries from URLs, and provides a clean UI for managing this data. It stores URLs using IndexedDB for persistence and real-time updates.
+Chrome Extension: Enhanced URL History & Search Query Extraction is a lightweight Chrome extension that tracks user browsing history, extracts search queries from URLs, and provides a clean UI for managing this data. It stores URLs using IndexedDB for persistence and real-time updates. it will show.
 
 
 
